@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@tanstack/react-query": "^5.87.1",
+    "@tanstack/react-query-devtools": "^5.87.3",
     "axios": "^1.11.0",
     "modern-normalize": "^3.0.1",
     "prop-types": "^15.8.1",
@@ -17,6 +19,7 @@
     "react-circular-progressbar": "^2.2.0",
     "react-dom": "^19.1.1",
     "react-hot-toast": "^2.6.0",
+    "react-paginate": "^8.3.0",
     "react-rating-stars-component": "^2.2.0",
     "react-stars": "^2.2.5"
   },
